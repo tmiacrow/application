@@ -1,1 +1,1 @@
-# application
+Приложение Закладки на python
